@@ -2,9 +2,9 @@
 
   Requisitos Funcionais                                      |  Requisitos Não Funcionais
   -----------------------------------------------------------|-----------------------------------------------------------
-  RF01. Localizar imagem de satélite                                                     |  RNF01. A imagem deve ser de alta resolução
-  RF02.                                                      |  RNF02. O download da imagem deve ser gratuita                        
-  RF03.                                                      |  RNF03. 
+  RF01. Localizar imagem de satélite com desmatamento                                                     |  RNF01. A imagem deve ser de alta resolução
+  RF02. Identificar técnicas de processamento digital de imagem                                                      |  RNF02. O download da imagem deve ser gratuita                        
+  RF03. Aplicar técnicas de processamento digital de imagem                                                    |  RNF03. 
   RF04.                                                      |  RNF04.
   RF05.                                                      |  RNF05.                         
   RF06.                                                      |  RNF06.
