@@ -2,7 +2,7 @@
 
 Aqui será realizada a descrição de projeto com a possibilidade de inserção de imagens e diagramas.
 
-![Inserir imagem do projeto](http://developer.r-project.org/Logo/Rlogo-5.png)
+![Inserir imagem do projeto](http://www2.dgi.inpe.br/catalogo/explore)
 
 Exemplo de diagrama
 
