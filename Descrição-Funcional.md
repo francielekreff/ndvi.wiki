@@ -21,6 +21,6 @@ graph TD;
     Resultado ficou satisfatório-->Sim;
     Resultado ficou satisfatório-->Não;
     Não-->Definir a melhor técnica;
-    Sim-->Finalizar
+    Sim-->Finalizar;
 ```
 
