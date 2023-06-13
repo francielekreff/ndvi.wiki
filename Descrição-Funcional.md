@@ -8,6 +8,6 @@ Exemplo de diagrama
 
 ```mermaid
 graph TD;
-    Início-->Localizar imagens de satélite;
+    Início-->Localizar_imagens_de_satélite;
 ```
 
