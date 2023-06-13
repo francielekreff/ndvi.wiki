@@ -18,6 +18,7 @@ graph TD;
     Identificar_técnicas_de_DSP-->Definir_melhor_técnica;
     Definir_melhor_técnica-->Aplicar_técnica;
     Aplicar_técnica-->Resultado_satisfatório;
+    Aplicar_técnica-->Resultado_insatisfatório
     Resultado_satisfatório-->Finalizar;
     Resultado_insatisfatório-->Definir_melhor_técnica;
 ```
