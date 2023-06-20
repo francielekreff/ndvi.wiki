@@ -4,10 +4,10 @@ A descrição dos testes será realizada nesta página.
 
 * Teste 1
 
-Descrição do teste.
+Verificar a visibilidade de áreas desmatadas dento da região de cobertura do satélite.
 
 
 * Teste 2
 
-Descrição do teste.
+Analisar os resultados: identificação de rios, floresta e desmatamento.
 
