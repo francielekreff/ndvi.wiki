@@ -1,5 +1,7 @@
 Esta página apresenta a descrição funcional do projeto.
 
+O diagrama abaixo apresenta as etapas a serem realizadas:
+
 ```mermaid
 graph TD;
     Início-->Localizar_imagens_de_satélite;
@@ -11,9 +13,6 @@ graph TD;
     Fazer_o_download-->Identificar_técnicas_de_DSP;
     Identificar_técnicas_de_DSP-->Definir_melhor_técnica;
     Definir_melhor_técnica-->Aplicar_técnica;
-    Aplicar_técnica-->Resultado_satisfatório;
-    Aplicar_técnica-->Resultado_insatisfatório
-    Resultado_satisfatório-->Finalizar;
-    Resultado_insatisfatório-->Definir_melhor_técnica;
+    Aplicar_técnica-->Finalizar;
 ```
-
+Durante as pesquisas para o desenvolvimento do projeto foi verificado que a técnica mais adequada para aplicação era o [NDVI](https://github.com/francielekreff/ndvi/wiki/NDVI).
