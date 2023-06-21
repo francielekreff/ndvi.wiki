@@ -1,14 +1,13 @@
-# Contextualização do projeto
 
-Nesta página será realizada a contextualização do projeto
+Nesta página será realizada a contextualização do projeto.
 
 ## Tema
-Identificação de áreas com desmatamento por meio de técnica de processamento digital de imagens
+Este trabalho tem como objetivo desenvolver uma metodologia de processamento de imagem para a identificação de áreas de desmatamento, a partir de imagens de sensoriamento remoto, utilizando a biblioteca OpenCV, linguagem de programação Python.
 
 ## Objetivo
 
 ### Objetivo geral
-Identificar áreas desmatadas em uma região de floresta
+Identificação de áreas com desmatamento por meio de técnicas de processamento digital de imagens.
 
 ### Objetivos secundários
 Com a finalidade de alcançar o objetivo geral os seguintes objetivos secundários foram planejados:
