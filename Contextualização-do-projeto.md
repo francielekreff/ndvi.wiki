@@ -1,5 +1,5 @@
 
-Nesta página será realizada a contextualização do projeto.
+Esta página apresenta a contextualização do projeto.
 
 ## Tema
 Este trabalho tem como objetivo desenvolver uma metodologia de processamento de imagem para a identificação de áreas de desmatamento, a partir de imagens de sensoriamento remoto, utilizando a biblioteca OpenCV, linguagem de programação Python.
