@@ -1,4 +1,4 @@
-Nesta página será realizada a descrição funcional do projeto.
+Esta página apresenta a descrição funcional do projeto.
 
 ```mermaid
 graph TD;
